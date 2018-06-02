@@ -15,3 +15,5 @@ Another Feature module is Dashboard Module which includes all the dashboard feat
 * View and modify hosted cuisines
 * View Notifications about upcoming bookings
 * View and modify Booked cuisines
+
+![Dashboard ](https://image.ibb.co/kHg8sd/Dashboard.jpg)
