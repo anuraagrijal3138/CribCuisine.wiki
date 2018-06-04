@@ -16,7 +16,7 @@ The initial approach was to include all the id's of cuisines that a particular u
 
 Our current approach is to use the built-in query like functionality provided by firebase:
 `var hosted-cuisines-query = firebase.database().ref('cuisines').orderbychild('userID').equalTo(auth.userID);`
-`hosted-cuisines-query.on('child_added', function(snap) {
+`hosted-cuisines-query.on('child_added', function(snap) {\ 
   var hosted-cuisine = snap.val();
   console.log(hosted-cuisine.cuisineName, hosted-cuisine.dormName);
 });`
