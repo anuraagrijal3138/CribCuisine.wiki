@@ -24,3 +24,6 @@ Our current approach is to use the built-in query like functionality provided by
 
 _hosted-cuisines-query_ will contain the reference to all the cuisines that was hosted by the current user. 
 This can be simply populated to the hosted-cuisines tab of the dashboard.
+
+More information about querying firebase list using angularfire  can be obtained here:
+[angularfireGithub](https://github.com/angular/angularfire2/blob/master/docs/rtdb/querying-lists.md)
